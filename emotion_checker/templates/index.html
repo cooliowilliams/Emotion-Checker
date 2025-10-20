@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Emotion Checker</title>
+  <style>
+    body {
+      background-color: #111;
+      color: #fff;
+      text-align: center;
+      font-family: Arial, sans-serif;
+    }
+    video {
+      width: 60%;
+      border-radius: 12px;
+      margin-top: 20px;
+      box-shadow: 0 0 20px rgba(0, 255, 255, 0.3);
+    }
+    h1 {
+      color: cyan;
+      margin-top: 30px;
+    }
+    #emotion {
+      font-size: 1.5rem;
+      margin-top: 15px;
+      color: yellow;
+    }
+  </style>
+</head>
+<body>
+  <h1>🤖 Real-Time AI Emotion Checker</h1>
+  <video id="webcam" autoplay playsinline></video>
+  <div id="emotion">Detecting emotion...</div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
+
